@@ -61,6 +61,19 @@ aside li {
   cursor: pointer;
 }
 
+.banner {
+  flex: 1;
+  background: #ddd;
+  margin-left: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  padding: 40px;
+  font-size: 20px;
+  border: 1px solid #ccc;
+}
+
 .productos {
   margin: 20px;
 }
