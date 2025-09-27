@@ -69,7 +69,7 @@ aside li {
   flex-direction: column;
   justify-content: center;
   text-align: center;
-  padding: 40px;
+  padding: 40px;  
   font-size: 20px;
   border: 1px solid #ccc;
 }
